@@ -1,0 +1,25 @@
+Ember Clash — a two-player forge fight
+
+A complete two-player fighting game on one screen, in a blacksmith's
+forge at dusk. Bara the Ember Brawler (heavy, slow, hard hits) fights
+Kira the Gale Swift (fast, light, quick strikes). Best of 3, 60 seconds
+a round, one keyboard: P1 moves with A/D, jumps with W, blocks with S,
+and strikes with F (jab), G (cross), H (sweep, knocks down), T
+(uppercut, launches). P2 uses the arrow keys to move, jump and block,
+and K, L, M, N for the same four moves, plus a jumping kick when either
+fighter attacks in the air.
+
+The fight has depth: blocking takes chip damage, a sweep that lands
+knocks the opponent flat, an uppercut launches them for a juggle, and
+a 6-frame input buffer forgives mistimed presses. Hits stop the action
+for a beat, the screen shakes, sparks fly, and floating damage numbers
+show every blow. Health bars drain with a ghost trail, round pips
+track the score, and a timer decides a round that runs out. Synthesised
+WebAudio sounds mark every hit, block and knockout — no audio files.
+
+Everything is drawn in code on a canvas in The Ember Forge: brick
+walls, a glowing furnace mouth, hanging chains, an anvil, and embers
+that rise and drift. There are no libraries, no network calls, and no
+external assets. The game runs from plain static files, and the same
+four scenes are staged deterministically for the screenshots: a
+mid-fight clash, a knockout, a sweep knockdown, and the title screen.
